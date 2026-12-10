@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t33-validador-de-rentabili.pages.dev/sitemap.xml
